@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serviços da Cooperativa Wansati Wachonga | Matola</title>
+  <meta
+    name="description"
+    content="Conheça os serviços da Cooperativa Wansati Wachonga: capacitação prática, empreendedorismo, economia circular, produção artesanal e encomendas na Matola."
+  />
+  <meta property="og:image" content="/uploads/logo-final-wansate-wachonga.jpg" />
+
+  <link
+  rel="icon"
+  type="image/svg+xml"
+  href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23C2185B'/%3E%3Ctext x='32' y='40' text-anchor='middle' fill='%23FFFFFF' font-family='Arial,sans-serif' font-size='26' font-weight='800' letter-spacing='-1'%3ECW%3C/text%3E%3C/svg%3E"
+/>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bricolage+Grotesque:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: "Archivo", sans-serif;
+      --font-display: "Bricolage Grotesque", sans-serif;
+
+      --color-bg: #FAF6EF;
+      --color-fg: #1F2A5C;
+      --color-primary: #C2185B;
+      --color-accent: #0F7B6C;
+      --color-card: #FFFAF4;
+      --color-muted: #EEE8DF;
+      --color-border: #D9D6CF;
+      --color-gold: #D9962B;
+    }
+
+    @layer base {
+      body {
+        background-color: var(--color-bg);
+        color: var(--color-fg);
+        font-family: var(--font-sans);
+        font-size: 17px;
+        line-height: 1.65;
+        overflow-x: hidden;
+      }
+
+      h1, h2, h3, h4, .font-display {
+        font-family: var(--font-display);
+        letter-spacing: -0.04em;
+        line-height: 1.08;
+      }
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-primary);
+      color: #ffffff;
+      padding: 15px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15px;
+      min-height: 52px;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Serviços",
+          "item": "/servicos"
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <div class="min-h-screen bg-[var(--color-bg)] text-[var(--color-fg)] flex flex-col">
+    <!-- HEADER -->
+    <header class="flex items-center justify-between gap-[10px] sm:gap-5 px-[5%] sm:px-[4.5%] py-[15px] sm:py-[22px] border-b border-[var(--color-border)] bg-[var(--color-bg)] text-[var(--color-fg)]">
+      <a href="/" class="flex items-center gap-[7px] sm:gap-3 font-display font-extrabold text-[10px] sm:text-[11px] md:text-[14px] leading-[1.2] tracking-[0.025em]">
+        <img
+          width="54"
+          height="54"
+          src="/src/assets/icon/logoWansati.webp"
+          alt="Logótipo da Cooperativa Wansati Wachonga"
+          class="w-[38px] h-[38px] sm:w-[54px] sm:h-[54px] object-contain rounded-full bg-white shrink-0"
+        />
+        <span>
+          WANSATI WACHONGA
+          <small class="block font-sans text-[7px] sm:text-[10px] font-normal tracking-[0.13em] mt-[7px]">
+            COOPERATIVA · MATOLA
+          </small>
+        </span>
+      </a>
+
+      <nav aria-label="Menu principal" class="hidden md:flex items-center gap-[12px] lg:gap-[18px] text-[11px] lg:text-[13px] font-semibold">
+        <a href="/servicos" aria-current="page" class="text-[var(--color-primary)]">Serviços</a>
+        <a href="/#sobre" class="hover:text-[var(--color-primary)] transition-colors">Sobre</a>
+        <a href="/#programas" class="hover:text-[var(--color-primary)] transition-colors">Programas</a>
+        <a href="/#pandzula" class="hover:text-[var(--color-primary)] transition-colors">Loja Pandzula</a>
+        <a href="/#impacto" class="hover:text-[var(--color-primary)] transition-colors">Impacto</a>
+        <a href="/#contactos" class="hover:text-[var(--color-primary)] transition-colors">Contactos</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="/#contactos" class="btn-primary max-w-[110px] sm:max-w-none text-[10px] sm:text-[12px] p-[10px] sm:px-4 sm:py-3 min-h-[44px]">
+          Apoie / Encomende ↗
+        </a>
+
+        <details id="mobile-menu" class="relative md:hidden">
+          <summary aria-label="Abrir menu" class="cursor-pointer text-[26px] leading-none list-none select-none px-1">
+            ☰
+          </summary>
+          <div class="absolute right-0 top-[40px] z-20 w-[230px] bg-[var(--color-bg)] p-5 rounded-lg border border-[var(--color-border)] shadow-[0_8px_30px_rgba(31,42,92,0.15)] grid gap-[14px] text-[14px] font-semibold">
+            <a href="/servicos" aria-current="page" class="text-[var(--color-primary)]">Serviços</a>
+            <a href="/#sobre">Sobre</a>
+            <a href="/#programas">Programas</a>
+            <a href="/#lab">Wansati LAB</a>
+            <a href="/#pandzula">Loja Pandzula</a>
+            <a href="/#agenda">Agenda</a>
+            <a href="/#contactos">Contactos</a>
+          </div>
+        </details>
+      </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="flex-1">
+      <section class="px-[6%] pt-[50px] pb-[35px] md:px-[7%] md:pt-[85px] md:pb-[60px] max-w-[1100px]">
+        <p class="text-[11px] tracking-[0.14em] font-bold uppercase">O QUE FAZEMOS · CADA PONTO CONTA</p>
+        <h1 class="text-[38px] md:text-[clamp(38px,5.2vw,70px)] font-extrabold my-5 md:mb-[26px]">
+          Competências, criatividade<br />e caminhos para crescer.
+        </h1>
+        <p class="max-w-[690px] text-[19px]">
+          Ligamos capacitação prática, produção e mercado para promover a autonomia económica. Conheça os serviços e as áreas de actividade da nossa cooperativa.
+        </p>
+      </section>
+
+      <section id="services-grid" aria-label="Serviços da cooperativa" class="px-[6%] pb-[50px] md:px-[7%] md:pb-[80px] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[18px] md:gap-[24px]"></section>
+
+      <section class="px-[6%] py-[40px] md:px-[7%] md:py-[65px] bg-[var(--color-muted)] border-t-2 border-dashed border-[var(--color-gold)]">
+        <p class="text-[11px] tracking-[0.14em] font-bold uppercase">FAÇA PARTE DESTA REDE</p>
+        <h2 class="text-[32px] md:text-[clamp(32px,4vw,48px)] font-extrabold max-w-[750px] mt-2 mb-3">
+          Vamos construir possibilidades juntas.
+        </h2>
+        <p class="max-w-[680px] mb-6">
+          Quer participar num programa, fazer uma encomenda ou propor uma parceria? Fale com a nossa equipa.
+        </p>
+        <a href="/#contactos" class="btn-primary">Contactar a cooperativa ↗</a>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="px-[6%] py-[40px] md:px-[7%] md:py-[45px] bg-[var(--color-fg)] text-[var(--color-bg)] space-y-4">
+      <a href="/" class="inline-flex items-center gap-3 font-display font-extrabold text-[14px] leading-[1.2]">
+        <img
+          width="54"
+          height="54"
+          src="/src/assets/icon/logoWansati.webp"
+          alt="Logótipo da Cooperativa Wansati Wachonga"
+          class="w-[54px] h-[54px] object-contain rounded-full bg-white shrink-0"
+        />
+        <span>
+          WANSATI WACHONGA
+          <small class="block font-sans text-[10px] font-normal tracking-[0.13em] mt-[7px]">
+            CADA PONTO CONTA.
+          </small>
+        </span>
+      </a>
+
+      <p class="text-[15px]">
+        Cooperativa de mulheres sem fins lucrativos.<br />
+        Economia criativa, sustentável e colectiva.
+      </p>
+
+      <p class="text-[14px] font-semibold">
+        <a href="/" class="hover:underline">Início</a>
+        ·
+        <a href="/servicos" class="hover:underline">Serviços</a>
+        ·
+        <a href="/#contactos" class="hover:underline">Contactos</a>
+      </p>
+
+      <small class="block text-[12px] [overflow-wrap:anywhere] opacity-90">
+        Lei n.º 23/2009 · NUEL 101075540 · NUIT 401120491
+      </small>
+    </footer>
+  </div>
+
+  <script>
+    const services = [
+      [
+        "scissors",
+        "Capacitação prática",
+        "Costurando Sonhos",
+        "Treinamento em corte, costura e artesanato, com gestão de pequenos negócios e inclusão digital.",
+        "/#sonhos"
+      ],
+      [
+        "growth",
+        "Empregabilidade e empreendedorismo",
+        "Wansati LAB",
+        "Desenvolvimento de competências, mentoria e ligação ao mercado para mulheres e jovens da Matola e de Marracuene.",
+        "/#lab"
+      ],
+      [
+        "leaf",
+        "Sustentabilidade e economia circular",
+        "Costurando Sonhos Verdes",
+        "Workshops de reaproveitamento de resíduos e reciclagem têxtil, transformando materiais em peças de croché e capulana.",
+        "/#verdes"
+      ],
+      [
+        "bag",
+        "Produção e comercialização",
+        "Loja Social Pandzula",
+        "Carteiras, brincos, necessaires, chinelos e casacos em capulana, além de cortinas por encomenda.",
+        "/#pandzula"
+      ],
+      [
+        "building",
+        "Encomendas para empresas e eventos",
+        "Produção personalizada",
+        "Uniformes, brindes e artigos personalizados. Converse com a equipa sobre as necessidades da sua organização.",
+        "/#contactos"
+      ],
+      [
+        "people",
+        "Mentoria e ligação ao mercado",
+        "Redes que criam oportunidades",
+        "Acompanhamento de iniciativas económicas, inclusão digital e ligação a empresas, feiras e espaços de comercialização no âmbito do Wansati LAB.",
+        "/#lab"
+      ]
+    ];
+
+    const paths = {
+      scissors:
+        "M6 6l12 12M6 18L18 6M8 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm0 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z",
+      growth: "M4 20V10m6 10V6m6 14V3M3 7l6-4 6 1 6-3",
+      leaf: "M20 3C8 2 2 8 5 15s15 5 15-12ZM4 21 16 9",
+      bag: "M5 7h14l2 14H3L5 7Zm3 0V5a4 4 0 0 1 8 0v2",
+      building: "M4 21V3h12v18M16 9h4v12M8 7h4M8 11h4M8 15h4M9 21v-3h3v3",
+      people:
+        "M8 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM2 21v-3a6 6 0 0 1 12 0v3M17 4a4 4 0 0 1 0 8m1 3a5 5 0 0 1 4 5v1"
+    };
+
+    const servicesGrid = document.getElementById("services-grid");
+    if (servicesGrid) {
+      servicesGrid.innerHTML = services
+        .map(([icon, title, program, description, href], index) => {
+          const isFeatured = index === 1;
+          const isGreenIcon = index === 2;
+
+          const cardClasses = isFeatured
+            ? "p-[26px] md:p-[32px] bg-[var(--color-fg)] text-[var(--color-bg)] border border-[var(--color-border)] rounded-[16px] flex flex-col"
+            : "p-[26px] md:p-[32px] bg-[var(--color-card)] text-[var(--color-fg)] border border-[var(--color-border)] rounded-[16px] flex flex-col";
+
+          const iconClasses = isGreenIcon
+            ? "grid place-items-center w-[60px] h-[60px] bg-[#e2eee8] text-[var(--color-accent)] rounded-[15px] mb-5 shrink-0"
+            : "grid place-items-center w-[60px] h-[60px] bg-[#f6e5d5] text-[var(--color-primary)] rounded-[15px] mb-5 shrink-0";
+
+          return `
+            <article class="${cardClasses}">
+              <span class="${iconClasses}">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="w-[30px] h-[30px]">
+                  <path d="${paths[icon] || ""}" />
+                </svg>
+              </span>
+              <p class="text-[11px] tracking-[0.14em] font-bold uppercase">${program}</p>
+              <h2 class="text-[29px] font-bold my-[10px]">${title}</h2>
+              <p class="mb-[26px]">${description}</p>
+              <a href="${href}" class="font-bold mt-auto inline-block hover:underline">Saiba mais ↗</a>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    const mobileMenu = document.getElementById("mobile-menu");
+    if (mobileMenu) {
+      mobileMenu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.open = false;
+        });
+      });
+    }
+  </script>
+</body>
+</html>

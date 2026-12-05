@@ -1,0 +1,29 @@
+{
+    "cleanUrls": true,
+    "trailingSlash": false,
+    "rewrites": [
+      {
+        "source": "/servicos",
+        "destination": "/src/pages/servicos.html"
+      },
+      {
+        "source": "/noticia-mozinclusao",
+        "destination": "/src/pages/noticia-mozinclusao.html"
+      },
+      {
+        "source": "/noticia-workshop-macaneta",
+        "destination": "/src/pages/noticia-workshop-macaneta.html"
+      }
+    ],
+    "headers": [
+      {
+        "source": "/src/assets/(.*)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
+      }
+    ]
+  }

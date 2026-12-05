@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="pt" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workshop de Economia Circular na Macaneta | Wansati</title>
+  <meta
+    name="description"
+    content="Veja como 16 mulheres criaram peças úteis a partir de resíduos no workshop Costurando Sonhos Verdes, realizado no CASIM, em Macaneta, Marracuene."
+  />
+  <meta property="og:type" content="article" />
+  <meta
+    property="og:image"
+    content="https://assets.kleap.io/116136/images/1794852559952-WANSATI-50.webp"
+  />
+
+  <link
+  rel="icon"
+  type="image/svg+xml"
+  href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23C2185B'/%3E%3Ctext x='32' y='40' text-anchor='middle' fill='%23FFFFFF' font-family='Arial,sans-serif' font-size='26' font-weight='800' letter-spacing='-1'%3ECW%3C/text%3E%3C/svg%3E"
+/>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bricolage+Grotesque:wght@400;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: "Archivo", sans-serif;
+      --font-display: "Bricolage Grotesque", sans-serif;
+
+      --color-bg: #FAF6EF;
+      --color-fg: #1F2A5C;
+      --color-primary: #C2185B;
+      --color-eyebrow: #A31650;
+      --color-accent: #0F7B6C;
+      --color-card: #FFFDF8;
+      --color-closing: #F1ECE2;
+      --color-muted-fg: #535C70;
+      --color-border: #D9D6CF;
+      --color-card-border: #DFD9CF;
+      --color-gold: #D9962B;
+    }
+
+    @layer base {
+      body {
+        background-color: var(--color-bg);
+        color: var(--color-fg);
+        font-family: var(--font-sans);
+        font-size: 18px;
+        line-height: 1.75;
+        overflow-x: hidden;
+      }
+
+      h1, h2, h3, h4, .font-display {
+        font-family: var(--font-display);
+        line-height: 1.12;
+        letter-spacing: -0.035em;
+      }
+
+      :focus-visible {
+        outline: 3px solid var(--color-eyebrow);
+        outline-offset: 5px;
+      }
+    }
+
+    .stitch-animated-path {
+      fill: none;
+      stroke: var(--color-primary);
+      stroke-width: 2;
+      stroke-dasharray: 7 8;
+      animation: sew 22s linear infinite;
+    }
+
+    @keyframes sew {
+      to {
+        stroke-dashoffset: -300;
+      }
+    }
+
+    dialog::backdrop {
+      background: rgba(15, 25, 35, 0.78);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .stitch-animated-path {
+        animation: none;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      "headline": "Workshop de Economia Circular & Artesanato",
+      "image": [
+        "https://assets.kleap.io/116136/images/1794852559952-WANSATI-50.webp"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "Cooperativa Wansati Wachonga"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Cooperativa Wansati Wachonga"
+      },
+      "description": "Workshop Costurando Sonhos Verdes no CASIM, Macaneta, com 16 mulheres e actividades práticas de economia circular."
+    }
+  </script>
+</head>
+<body>
+  <div class="min-h-screen bg-[var(--color-bg)] text-[var(--color-fg)]">
+    <!-- HEADER -->
+    <header class="px-5 sm:px-[4.5%] py-4 sm:py-[22px] flex items-center justify-between gap-5 border-b border-[var(--color-border)]">
+      <a href="/" class="flex items-center gap-3 font-display font-extrabold text-[12px] sm:text-[14px] leading-[1.2]">
+        <img
+          src="/src/assets/icon/logoWansati.webp"
+          alt="Logótipo da Cooperativa Wansati Wachonga"
+          width="54"
+          height="54"
+          class="w-[54px] h-[54px] rounded-full object-contain bg-white shrink-0"
+        />
+        <span>
+          WANSATI WACHONGA
+          <small class="block font-sans text-[9px] font-normal tracking-[0.16em] mt-[7px]">
+            COOPERATIVA · MATOLA
+          </small>
+        </span>
+      </a>
+
+      <nav id="desktop-nav" aria-label="Menu principal" class="hidden lg:flex gap-5 text-[13px] font-semibold"></nav>
+
+      <details id="mobile-menu" class="relative lg:hidden">
+        <summary aria-label="Abrir menu" class="cursor-pointer min-h-[44px] p-2 list-none font-semibold text-[15px] flex items-center">
+          Menu
+        </summary>
+        <nav id="mobile-nav" aria-label="Menu móvel" class="absolute right-0 top-[45px] z-20 bg-[var(--color-bg)] p-6 rounded-lg border border-[var(--color-border)] shadow-[0_8px_25px_rgba(31,42,92,0.15)] grid gap-3 w-[210px] text-[14px] font-semibold"></nav>
+      </details>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="grid grid-cols-1 md:grid-cols-[1fr_1.15fr] items-center">
+        <div class="px-[6%] py-[38px] md:px-[10%] md:py-[60px]">
+          <p class="text-[12px] font-bold tracking-[0.13em] text-[var(--color-eyebrow)] uppercase mb-[22px]">
+            COSTURANDO SONHOS VERDES · MACANETA
+          </p>
+          <h1 class="text-[40px] md:text-[clamp(36px,4.4vw,64px)] font-extrabold my-5">
+            Workshop de Economia Circular &amp; Artesanato
+          </h1>
+          <p class="text-[24px] text-[var(--color-accent)] mb-[22px]">
+            Resíduos que se transformam em oportunidades
+          </p>
+          <p class="m-0">
+            <strong>11 e 12 de Novembro</strong><br />
+            CASIM · Macaneta, Marracuene
+          </p>
+        </div>
+
+        <img
+          src="https://assets.kleap.io/116136/images/1794852559952-WANSATI-50.webp"
+          width="1000"
+          height="667"
+          alt="Participantes e monitora a trabalhar nas máquinas de costura no CASIM, Macaneta"
+          fetchpriority="high"
+          class="block max-w-full w-full h-auto object-contain self-center"
+        />
+      </section>
+
+      <!-- RESUMO -->
+      <section class="max-w-[1250px] mx-auto px-[6%] py-[42px] md:px-[5%] md:py-[65px] grid grid-cols-1 md:grid-cols-[1.1fr_1fr] gap-[25px] md:gap-[45px] items-center">
+        <div>
+          <p class="text-[12px] font-bold tracking-[0.13em] text-[var(--color-eyebrow)] uppercase mb-3">
+            CRIAR, PRODUZIR, PARTILHAR
+          </p>
+          <h2 class="text-[clamp(30px,3.4vw,45px)] font-bold mt-3 mb-[25px]">
+            O valor começa nas mãos de quem cria.
+          </h2>
+          <p class="mb-[22px]">
+            Uma iniciativa da Cooperativa Wansati Wachonga, no âmbito do projecto <strong>Costurando Sonhos Verdes</strong>, reuniu 16 mulheres de Marracuene e da Macaneta para transformar resíduos em peças úteis e com valor. Durante 2 dias, a capacitação prática ligou o saber fazer à economia circular, com aprendizagem pela experiência e partilha entre participantes.
+          </p>
+          <p class="mb-[22px]">
+            O encontro decorreu no CASIM – Centro Comunitário de Artesanato, Sustentabilidade e Inclusão da Macaneta, uma iniciativa da Cooperativa de Educação Ambiental Repensar. Com entrada gratuita, contou com o apoio da Arete Arts Foundation e a parceria da Repensar, tendo o CASIM como anfitrião.
+          </p>
+
+          <div class="flex flex-wrap gap-[28px] mt-[30px]">
+            <div>
+              <strong class="block font-display font-bold text-[32px] text-[var(--color-accent)] leading-tight">16 mulheres</strong>
+              <span class="text-[15px]">A criar e a produzir</span>
+            </div>
+            <div>
+              <strong class="block font-display font-bold text-[32px] text-[var(--color-accent)] leading-tight">2 dias</strong>
+              <span class="text-[15px]">De capacitação prática</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="m-0">
+          <img
+            src="https://assets.kleap.io/116136/images/1794852532711-WANSATI-33.webp"
+            width="1000"
+            height="667"
+            alt="Mulheres a criar em conjunto à volta da mesa no espaço exterior do CASIM"
+            loading="lazy"
+            class="block max-w-full w-full h-auto object-contain rounded-lg"
+          />
+          <figcaption class="text-[15px] text-[var(--color-muted-fg)] pt-3">
+            Aprendizagem prática e partilha de experiências no CASIM.
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- DIVISOR PONTILHADO -->
+      <div class="px-[5%] max-w-[1250px] mx-auto" aria-hidden="true">
+        <svg viewBox="0 0 1200 65" class="block w-full h-[42px]">
+          <path d="M0 32 C180 32 170 4 300 32 S480 62 600 32 S780 4 900 32 S1080 62 1200 32" class="stitch-animated-path" />
+        </svg>
+      </div>
+
+      <!-- O QUE SE FEZ -->
+      <section class="max-w-[1250px] mx-auto px-[6%] py-[42px] md:px-[5%] md:py-[65px]">
+        <p class="text-[12px] font-bold tracking-[0.13em] text-[var(--color-eyebrow)] uppercase mb-3">
+          ECONOMIA CIRCULAR EM ACÇÃO
+        </p>
+        <h2 class="text-[clamp(30px,3.4vw,45px)] font-bold mt-3 mb-[25px]">O que se fez</h2>
+        <p class="max-w-[850px] mb-[22px]">
+          As participantes trabalharam em grupos paralelos, cada um acompanhado por uma monitora: um com noções básicas de costura e outro a aprender do zero. O ritmo de cada mulher encontrou espaço na construção colectiva.
+        </p>
+
+        <div id="feature-cards" class="grid grid-cols-1 md:grid-cols-3 gap-[15px] md:gap-6 mt-[35px]"></div>
+      </section>
+
+      <!-- DIVISOR PONTILHADO -->
+      <div class="px-[5%] max-w-[1250px] mx-auto" aria-hidden="true">
+        <svg viewBox="0 0 1200 65" class="block w-full h-[42px]">
+          <path d="M0 32 C180 32 170 4 300 32 S480 62 600 32 S780 4 900 32 S1080 62 1200 32" class="stitch-animated-path" />
+        </svg>
+      </div>
+
+      <!-- GALERIA -->
+      <section aria-labelledby="galeria-titulo" class="max-w-[1250px] mx-auto px-[6%] py-[42px] md:px-[5%] md:py-[65px]">
+        <p class="text-[12px] font-bold tracking-[0.13em] text-[var(--color-eyebrow)] uppercase mb-3">
+          UM OLHAR SOBRE O ENCONTRO
+        </p>
+        <h2 id="galeria-titulo" class="text-[clamp(30px,3.4vw,45px)] font-bold mt-3 mb-[25px]">
+          Momentos do workshop
+        </h2>
+        <p class="mb-[22px]">
+          Seleccione uma fotografia para ampliar. As imagens são apresentadas por inteiro, preservando os registos originais.
+        </p>
+
+        <div id="photo-gallery" class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-[22px] mt-[30px] items-start"></div>
+      </section>
+
+      <!-- PARCEIROS -->
+      <section class="max-w-[1250px] mx-auto px-[6%] py-[42px] md:px-[5%] md:py-[65px]">
+        <h2 class="text-[clamp(30px,3.4vw,45px)] font-bold mt-3 mb-[25px]">Uma rede que torna possível</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7 mt-[35px]">
+          <div class="border-t-2 border-[var(--color-gold)] pt-[25px]">
+            <p class="text-[12px] font-bold tracking-[0.13em] text-[var(--color-eyebrow)] uppercase mb-3">UMA INICIATIVA</p>
+            <img
+              src="/src/assets/icon/logoWansati.webp"
+              width="140"
+              height="140"
+              alt="Cooperativa Wansati Wachonga"
+              loading="lazy"
+              class="w-[140px] h-[140px] object-contain block mb-3"
+            />
+            <h3 class="text-[25px] font-bold">Wansati Wachonga</h3>
+          </div>
+
+          <div class="border-t-2 border-[var(--color-gold)] pt-[25px]">
+            <p class="text-[12px] font-bold tracking-[0.13em] text-[var(--color-eyebrow)] uppercase mb-3">APOIO</p>
+            <div class="w-[160px] max-w-full h-[140px] grid place-content-center text-center border border-dashed border-[#72798A] bg-[var(--color-card)] text-[15px] mb-3">
+              Logótipo<br />[A COMPLETAR]
+            </div>
+            <h3 class="text-[25px] font-bold">Arete Arts Foundation</h3>
+          </div>
+
+          <div class="border-t-2 border-[var(--color-gold)] pt-[25px]">
+            <p class="text-[12px] font-bold tracking-[0.13em] text-[var(--color-eyebrow)] uppercase mb-3">PARCEIRO</p>
+            <div class="w-[160px] max-w-full h-[140px] grid place-content-center text-center border border-dashed border-[#72798A] bg-[var(--color-card)] text-[15px] mb-3">
+              Logótipo<br />[A COMPLETAR]
+            </div>
+            <h3 class="text-[25px] font-bold">Repensar</h3>
+            <p class="mt-2">CASIM · anfitrião</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ENCERRAMENTO E PARTILHA -->
+      <section class="bg-[var(--color-closing)]">
+        <div class="max-w-[1250px] mx-auto px-[6%] py-[42px] md:px-[5%] md:py-[65px]">
+          <h2 class="text-[clamp(30px,3.4vw,45px)] font-bold mt-3 mb-[25px]">
+            O que se cria continua a circular.
+          </h2>
+          <p class="max-w-[850px] m-0">
+            Agradecemos às participantes, às monitoras e aos parceiros por um encontro construído na prática e na partilha. As peças criadas integram o acervo da Cooperativa e a futura exposição da Arete Arts Foundation, prolongando o diálogo entre criação, sustentabilidade e oportunidades económicas.
+          </p>
+        </div>
+
+        <figure class="m-0">
+          <img
+            src="https://assets.kleap.io/116136/images/1794852420794-WANSATI-77.webp"
+            width="1000"
+            height="667"
+            alt="Participantes e monitoras com as peças criadas no workshop"
+            loading="lazy"
+            class="block max-w-full w-full h-auto object-contain"
+          />
+          <figcaption class="text-[15px] text-[var(--color-muted-fg)] py-4 px-[5%]">
+            Participantes e monitoras com as peças criadas no workshop
+          </figcaption>
+        </figure>
+
+        <div class="max-w-[1250px] mx-auto px-[6%] py-[42px] md:px-[5%] md:py-[65px] flex flex-col md:flex-row justify-between items-start gap-[30px]">
+          <a
+            href="/#noticias"
+            class="inline-block px-5 py-[14px] rounded-lg bg-[var(--color-primary)] text-white text-[16px] font-semibold hover:opacity-95 transition-opacity"
+          >
+            ← Voltar às notícias/projectos
+          </a>
+
+          <div>
+            <h3 class="text-[25px] font-bold mb-3">Partilhe esta iniciativa</h3>
+            <div class="flex flex-wrap gap-[10px]">
+              <button
+                id="share-native"
+                type="button"
+                class="px-5 py-[14px] rounded-lg bg-[var(--color-primary)] text-white text-[16px] font-semibold border-0 cursor-pointer hover:opacity-95 transition-opacity"
+              >
+                Partilhar notícia
+              </button>
+              <a
+                id="share-whatsapp"
+                href="https://wa.me/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-block px-5 py-[14px] rounded-lg bg-[var(--color-accent)] text-white text-[16px] font-semibold hover:opacity-95 transition-opacity"
+              >
+                WhatsApp
+              </a>
+              <a
+                id="share-facebook"
+                href="https://www.facebook.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-block px-5 py-[14px] rounded-lg bg-[var(--color-primary)] text-white text-[16px] font-semibold hover:opacity-95 transition-opacity"
+              >
+                Facebook
+              </a>
+            </div>
+            <p id="share-status" role="status" class="mt-3 text-[15px] font-semibold text-[var(--color-accent)] m-0"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="px-[6%] py-[42px] md:px-[5%] md:py-[40px] border-t border-[var(--color-border)] space-y-[10px]">
+      <a href="/" class="font-bold hover:underline">Cooperativa Wansati Wachonga</a>
+      <p class="m-0">Economia criativa, sustentável e colectiva.</p>
+      <a href="/#contactos" class="inline-block font-semibold hover:underline">Contacte a Cooperativa ↗</a>
+    </footer>
+
+    <!-- MODAL DE AMPLIAÇÃO -->
+    <dialog
+      id="photo-dialog"
+      aria-label="Fotografia ampliada"
+      class="border-0 rounded-[12px] p-5 max-w-[94vw] max-h-[94vh] bg-[var(--color-bg)] text-[var(--color-fg)] m-auto"
+    >
+      <button
+        id="close-photo"
+        type="button"
+        autofocus
+        class="block ml-auto mb-[15px] border border-[var(--color-fg)] px-[18px] py-2 rounded-[6px] bg-white text-[var(--color-fg)] cursor-pointer font-semibold"
+      >
+        Fechar ×
+      </button>
+      <img
+        id="expanded-photo"
+        alt=""
+        class="block max-w-[85vw] max-h-[74vh] w-auto h-auto mx-auto object-contain"
+      />
+      <p id="expanded-caption" class="text-[16px] mt-3 mb-0 text-center"></p>
+    </dialog>
+  </div>
+
+  <script>
+    const root = "https://assets.kleap.io/116136/images/";
+
+    const photos = [
+      ["1794852559952-WANSATI-50.webp", "Participantes e monitora a trabalhar nas máquinas de costura no CASIM, Macaneta", 1000, 667],
+      ["1794852543849-WANSATI-42.webp", "Máquinas de costura preparadas para a capacitação prática no CASIM", 1000, 640],
+      ["1794852532711-WANSATI-33.webp", "Mulheres a criar em conjunto à volta da mesa no espaço exterior do CASIM", 1000, 667],
+      ["1794852529226-WANSATI-31.webp", "Participantes a preparar tecidos e peças nas mesas de trabalho do CASIM", 1000, 667],
+      ["1794852526041-WANSATI-28.webp", "Mãos a coser um acessório com tecido reaproveitado e capulana", 1000, 667],
+      ["1794852522616-WANSATI-21.webp", "Participantes a recolher e separar materiais para reaproveitamento", 1000, 667],
+      ["1794852509670-WANSATI-17.webp", "Momento das actividades de economia circular na Macaneta", 1000, 667],
+      ["1794852505448-WANSATI-14.webp", "Registo da participação das mulheres no workshop na Macaneta", 1000, 667],
+      ["1794852500599-WANSATI-11.webp", "Actividade do projecto Costurando Sonhos Verdes na Macaneta", 1000, 667],
+      ["1794852490835-WANSATI-6.webp", "Registo do encontro de capacitação prática no CASIM", 1000, 667],
+      ["1794852486426-WANSATI-4.webp", "Momento do workshop de economia circular e artesanato no CASIM", 1000, 667],
+      ["1794852481545-WANSATI.webp", "Registo fotográfico do projecto na Macaneta, Marracuene", 1000, 667],
+      ["1794852420794-WANSATI-77.webp", "Participantes e monitoras com as peças criadas no workshop", 1000, 667]
+    ];
+
+    const nav = [
+      ["Serviços", "/src/pages/servicos.html"],
+      ["Notícias", "/#noticias"],
+      ["Sobre", "/#sobre"],
+      ["Programas", "/#programas"],
+      ["Loja Pandzula", "/#pandzula"],
+      ["Impacto", "/#impacto"],
+      ["Contactos", "/#contactos"]
+    ];
+
+    const featureCards = [
+      {
+        photoIndex: 5,
+        title: "Resíduos reaproveitados",
+        description: "Embalagens Tetra Pak de sumo e leite, tecido de calças de jeans e garrafas de plástico PET ganharam novas possibilidades de utilização, incluindo carteiras de Tetra Pak.",
+        caption: "Recolha e triagem de materiais reaproveitáveis",
+        borderClass: ""
+      },
+      {
+        photoIndex: 3,
+        title: "Mochilas de jeans",
+        description: "O tecido de calças de ganga foi trabalhado na criação de mochilas, aliando técnicas de costura ao aproveitamento de materiais existentes.",
+        caption: "Mochilas feitas com tecido de calças de ganga",
+        borderClass: "border-b-4 border-b-[var(--color-gold)]"
+      },
+      {
+        photoIndex: 4,
+        title: "Acessórios em capulana",
+        description: "A criação de brincos de plástico revestidos com capulana aproximou o reaproveitamento de resíduos da expressão artesanal e da identidade dos tecidos.",
+        caption: "Detalhes e acessórios em capulana",
+        borderClass: "border-b-4 border-b-[var(--color-primary)]"
+      }
+    ];
+
+    // Navegação desktop e mobile
+    const navHtml = nav
+      .map(([label, href]) => `<a href="${href}" class="hover:text-[var(--color-primary)] transition-colors">${label}</a>`)
+      .join("");
+
+    const desktopNav = document.getElementById("desktop-nav");
+    const mobileNav = document.getElementById("mobile-nav");
+    if (desktopNav) desktopNav.innerHTML = navHtml;
+    if (mobileNav) mobileNav.innerHTML = navHtml;
+
+    // Cartões "O que se fez"
+    const cardsContainer = document.getElementById("feature-cards");
+    if (cardsContainer) {
+      cardsContainer.innerHTML = featureCards
+        .map((card) => {
+          const [file, alt, w, h] = photos[card.photoIndex];
+          return `
+            <article class="bg-[var(--color-card)] border border-[var(--color-card-border)] rounded-[12px] overflow-hidden ${card.borderClass}">
+              <img
+                src="${root}${file}"
+                width="${w}"
+                height="${h}"
+                alt="${alt}"
+                loading="lazy"
+                class="block max-w-full w-full h-auto object-contain"
+              />
+              <div class="p-[18px] md:p-6">
+                <h3 class="text-[25px] font-bold mt-0 mb-3">${card.title}</h3>
+                <p class="text-[17px] mb-[22px]">${card.description}</p>
+                <p class="text-[15px] text-[var(--color-muted-fg)] pt-3 m-0">${card.caption}</p>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    // Galeria de fotos
+    const galleryContainer = document.getElementById("photo-gallery");
+    if (galleryContainer) {
+      galleryContainer.innerHTML = photos
+        .slice(1, 12)
+        .map(([src, alt, w, h]) => {
+          const fullSrc = `${root}${src}`;
+          return `
+            <button
+              type="button"
+              data-photo="${fullSrc.replace(/"/g, "&quot;")}"
+              data-description="${alt.replace(/"/g, "&quot;")}"
+              aria-label="Ampliar: ${alt.replace(/"/g, "&quot;")}"
+              class="p-0 border border-[var(--color-border)] rounded-[10px] overflow-hidden bg-[var(--color-card)] text-[var(--color-fg)] text-left cursor-pointer hover:border-[var(--color-primary)] transition-colors"
+            >
+              <img
+                src="${fullSrc}"
+                width="${w}"
+                height="${h}"
+                alt="${alt}"
+                loading="lazy"
+                class="block max-w-full w-full h-auto object-contain"
+              />
+              <span class="block p-3 text-[14px] font-medium">Ampliar fotografia ↗</span>
+            </button>
+          `;
+        })
+        .join("");
+    }
+
+    // Fechar menu mobile ao clicar num link
+    const mobileMenu = document.getElementById("mobile-menu");
+    if (mobileMenu) {
+      mobileMenu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.open = false;
+        });
+      });
+    }
+
+    // Modal de ampliação (<dialog>)
+    const dialog = document.getElementById("photo-dialog");
+    const expanded = document.getElementById("expanded-photo");
+    const caption = document.getElementById("expanded-caption");
+
+    if (dialog && expanded && caption) {
+      document.querySelectorAll("[data-photo]").forEach((button) => {
+        button.addEventListener("click", () => {
+          expanded.src = button.dataset.photo || "";
+          expanded.alt = button.dataset.description || "";
+          caption.textContent = button.dataset.description || "";
+          dialog.showModal();
+        });
+      });
+
+      document.getElementById("close-photo")?.addEventListener("click", () => {
+        dialog.close();
+      });
+
+      dialog.addEventListener("click", (event) => {
+        if (event.target === dialog) {
+          dialog.close();
+        }
+      });
+    }
+
+    // Partilha
+    const url = window.location.origin + window.location.pathname;
+    const wa = document.getElementById("share-whatsapp");
+    const fb = document.getElementById("share-facebook");
+    if (wa) {
+      wa.href = "https://wa.me/?text=" + encodeURIComponent("Workshop de Economia Circular & Artesanato — " + url);
+    }
+    if (fb) {
+      fb.href = "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(url);
+    }
+
+    document.getElementById("share-native")?.addEventListener("click", async () => {
+      const status = document.getElementById("share-status");
+      try {
+        if (navigator.share) {
+          await navigator.share({
+            title: "Workshop de Economia Circular & Artesanato",
+            url
+          });
+        } else if (navigator.clipboard) {
+          await navigator.clipboard.writeText(url);
+          if (status) status.textContent = "Ligação copiada para partilhar.";
+        }
+      } catch {
+        if (status) status.textContent = "Pode partilhar através do WhatsApp ou Facebook.";
+      }
+    });
+  </script>
+</body>
+</html>

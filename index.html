@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="pt" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cooperativa Wansati Wachonga | Matola, Moçambique</title>
+  <meta name="description" content="Cooperativa de mulheres na Matola que promove autonomia económica através do Wansati LAB, capacitação prática, economia criativa e Loja Social Pandzula." />
+  <meta property="og:image" content="/src/assets/icon/logoWansati.webp" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23C2185B'/%3E%3Ctext x='32' y='40' text-anchor='middle' fill='%23FFFFFF' font-family='Arial,sans-serif' font-size='26' font-weight='800' letter-spacing='-1'%3ECW%3C/text%3E%3C/svg%3E"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bricolage+Grotesque:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: "Archivo", sans-serif;
+      --font-display: "Bricolage Grotesque", sans-serif;
+
+      --color-bg: #FAF6EF;
+      --color-fg: #1F2A5C;
+      --color-primary: #C2185B;
+      --color-accent: #0F7B6C;
+      --color-card: #FFFAF4;
+      --color-muted: #EEE8DF;
+      --color-muted-fg: #555D76;
+      --color-border: #D9D6CF;
+      --color-brand: #1F2A5C;
+      --color-gold: #D9962B;
+    }
+
+    @layer base {
+      body {
+        background-color: var(--color-bg);
+        color: var(--color-fg);
+        font-family: var(--font-sans);
+        font-size: 17px;
+        line-height: 1.65;
+        overflow-x: hidden;
+      }
+
+      h1, h2, h3, h4, .font-display {
+        font-family: var(--font-display);
+      }
+    }
+
+    .display-heading {
+      font-family: var(--font-display);
+      line-height: 1.07;
+      letter-spacing: -0.045em;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 54px;
+      padding: 15px 24px;
+      background-color: var(--color-primary);
+      color: #ffffff;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15px;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+    }
+
+    .btn-primary.btn-sm {
+      font-size: 12px;
+      padding: 12px 16px;
+      min-height: 44px;
+    }
+
+    .text-link-underline {
+      font-size: 15px;
+      font-weight: 600;
+      border-bottom: 1px solid currentColor;
+      padding-bottom: 4px;
+      display: inline-block;
+    }
+
+    .stitch-path {
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-dasharray: 7 7;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Cooperativa Wansati Wachonga",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Avenida 4 de Outubro 2479, Bairro T3, Infulene",
+        "addressLocality": "Matola",
+        "addressCountry": "MZ"
+      },
+      "email": "wansati.wachonga.cooperativa@gmail.com",
+      "telephone": [
+        "+258 84 281 9269",
+        "+258 84 143 8990",
+        "+258 82 940 3240"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <div id="inicio" class="min-h-screen bg-[var(--color-bg)] text-[var(--color-fg)]">
+    <!-- HEADER -->
+    <header class="flex items-center justify-between gap-3 sm:gap-6 px-[5%] sm:px-[4.5%] py-[15px] sm:py-[22px] border-b border-[var(--color-border)] bg-[var(--color-bg)] text-[var(--color-fg)]">
+      <a href="/" class="flex items-center gap-[7px] sm:gap-3 font-display font-extrabold text-[11px] md:text-[14px] tracking-[0.025em] leading-[1.2]">
+        <img
+          width="54"
+          height="54"
+          src="/src/assets/icon/logoWansati.webp"
+          alt="Logótipo da Cooperativa Wansati Wachonga"
+          class="w-[38px] h-[38px] sm:w-[54px] sm:h-[54px] object-contain rounded-full bg-white shrink-0"
+        />
+        <span>
+          WANSATI WACHONGA
+          <small class="block font-sans text-[7px] sm:text-[9px] font-normal tracking-[0.16em] mt-[7px]">
+            COOPERATIVA · MATOLA
+          </small>
+        </span>
+      </a>
+
+      <nav aria-label="Menu principal" class="hidden md:flex items-center gap-[14px] lg:gap-[23px] font-sans text-[11px] lg:text-[13px] font-semibold">
+        <a href="/src/pages/servicos.html" class="hover:text-[var(--color-primary)] transition-colors">Serviços</a>
+        <a href="/src/pages/noticia-mozinclusao.html" class="hover:text-[var(--color-primary)] transition-colors">Notícia</a>
+        <a href="#sobre" class="hover:text-[var(--color-primary)] transition-colors">Sobre</a>
+        <a href="#programas" class="hover:text-[var(--color-primary)] transition-colors">Programas</a>
+        <a href="#pandzula" class="hover:text-[var(--color-primary)] transition-colors">Loja Pandzula</a>
+        <a href="#impacto" class="hover:text-[var(--color-primary)] transition-colors">Impacto</a>
+        <a href="#contactos" class="hover:text-[var(--color-primary)] transition-colors">Contactos</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="#contactos" class="btn-primary btn-sm max-w-[115px] sm:max-w-none text-[10px] sm:text-[12px] p-[10px] sm:px-4 sm:py-3">
+          Apoie / Encomende ↗
+        </a>
+
+        <details id="mobile-menu" class="relative md:hidden">
+          <summary aria-label="Abrir menu" class="cursor-pointer text-[25px] leading-none list-none select-none px-1">
+            ☰
+          </summary>
+          <div class="absolute right-0 top-[45px] bg-[var(--color-bg)] shadow-[0_8px_30px_rgba(31,42,92,0.15)] border border-[var(--color-border)] rounded-lg z-20 w-[230px] p-5 grid gap-[15px] text-[14px] font-semibold">
+            <a href="/src/pages/servicos.html">Serviços</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#programas">Programas</a>
+            <a href="#lab">Wansati LAB</a>
+            <a href="#pandzula">Loja Pandzula</a>
+            <a href="#agenda">Agenda</a>
+            <a href="#contactos">Contactos</a>
+          </div>
+        </details>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-[1.04fr_1fr] min-h-[530px] md:min-h-[640px]">
+        <div class="px-[6%] py-[38px] sm:px-[8%] sm:py-[45px] md:pt-[66px] md:pr-[7%] md:pb-[46px] md:pl-[9%] self-center">
+          <p class="text-[11px] font-bold tracking-[0.15em] uppercase mb-[22px]">CADA PONTO CONTA.</p>
+          <h1 class="display-heading text-[14px] tracking-[0.02em] font-semibold mb-[26px]">
+            Wansati Wachonga
+            <span class="block text-[49px] sm:text-[48px] lg:text-[clamp(45px,4.8vw,76px)] tracking-[-0.055em] font-extrabold mt-[14px] leading-[1.02]">
+              Mulheres que cosem o seu próprio futuro.
+            </span>
+          </h1>
+          <p class="max-w-[470px] text-[var(--color-muted-fg)] text-[16px] md:text-[18px]">
+            Da Matola para novos caminhos. Autonomia económica através da economia criativa, do trabalho colectivo e de oportunidades que se constroem juntas.
+          </p>
+
+          <div class="flex items-center gap-[14px] md:gap-[24px] flex-wrap mt-[30px]">
+            <a href="#lab" class="btn-primary text-[12px] md:text-[15px] p-[14px] md:px-6 md:py-[15px]">
+              Conheça o Wansati LAB ↗
+            </a>
+            <a href="#pandzula" class="text-link-underline">Visite a Loja →</a>
+          </div>
+
+          <div class="mt-[25px] md:mt-[44px] text-[12px] flex gap-[9px] items-center">
+            <span class="h-2 w-2 bg-[var(--color-accent)] rounded-full inline-block shrink-0"></span>
+            Bairro T3 · Infulene · Matola, Moçambique
+          </div>
+        </div>
+
+        <div class="relative bg-[var(--color-brand)] min-h-[320px] sm:min-h-[500px] md:min-h-[580px] overflow-hidden">
+          <img
+            width="940"
+            height="650"
+            src="https://images.pexels.com/photos/40151678/pexels-photo-40151678.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+            alt="Mãos a trabalhar numa máquina de costura; fotografia ilustrativa"
+            fetchpriority="high"
+            class="w-full h-full object-cover block"
+          />
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[var(--color-brand)] via-transparent to-transparent opacity-80"></div>
+          <div class="absolute bottom-[25px] md:bottom-[40px] left-[20px] md:left-[40px] z-10 text-white font-display text-[32px] sm:text-[28px] lg:text-[40px] leading-[1.02] font-extrabold tracking-[-0.03em]">
+            SABER FAZER.<br />PODER ESCOLHER.
+          </div>
+          <span class="absolute top-[20px] md:top-[30px] right-[20px] md:right-[30px] z-10 w-[85px] h-[85px] md:w-[110px] md:h-[110px] flex items-center justify-center text-center rounded-full bg-[var(--color-gold)] text-[var(--color-fg)] rotate-[10deg] text-[13px] md:text-[16px] leading-[1.2] font-bold">
+            Cada<br />ponto<br />conta ↗
+          </span>
+        </div>
+      </section>
+
+      <!-- NÚMEROS / IMPACTO -->
+      <section id="impacto" class="grid grid-cols-2 md:grid-cols-4 bg-[var(--color-brand)] text-white px-[6%] py-[30px] md:px-[7%] md:py-[34px] gap-[28px] md:gap-[32px]">
+        <div class="border-r border-dashed border-white/60 pr-5">
+          <strong class="font-display text-[42px] md:text-[50px] leading-none block">+300</strong>
+          <span class="block text-[13px] mt-[9px] max-w-[180px]">mulheres capacitadas desde 2017</span>
+        </div>
+        <div class="md:border-r md:border-dashed md:border-white/60 pr-5">
+          <strong class="font-display text-[42px] md:text-[50px] leading-none block">7</strong>
+          <span class="block text-[13px] mt-[9px] max-w-[180px]">fundadoras e fundadores</span>
+        </div>
+        <div class="border-r border-dashed border-white/60 pr-5">
+          <strong class="font-display text-[42px] md:text-[50px] leading-none block">15</strong>
+          <span class="block text-[13px] mt-[9px] max-w-[180px]">membros cooperantes</span>
+        </div>
+        <div class="pr-5">
+          <strong class="font-display text-[42px] md:text-[50px] leading-none block">2018</strong>
+          <span class="block text-[13px] mt-[9px] max-w-[180px]">ano do registo formal</span>
+        </div>
+      </section>
+
+      <!-- PROGRAMAS -->
+      <section id="programas" class="px-[6%] py-[55px] md:px-[7%] md:py-[90px] scroll-mt-5">
+        <div class="grid grid-cols-1 md:grid-cols-[1.2fr_1fr] gap-[25px] md:gap-[60px] items-end mb-[25px] md:mb-[35px]">
+          <div>
+            <p class="text-[11px] font-bold tracking-[0.15em] uppercase mb-[22px]">COMPETÊNCIAS QUE ABREM CAMINHOS</p>
+            <h2 class="display-heading text-[39px] md:text-[clamp(36px,4.1vw,58px)] font-extrabold m-0">
+              O futuro faz-se<br />com as nossas mãos.
+            </h2>
+          </div>
+          <p class="max-w-[440px] text-[var(--color-muted-fg)] m-0">
+            Capacitar, produzir, conectar e reinvestir. Três programas, uma mesma ambição: transformar o saber em possibilidades de rendimento.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-[18px]">
+          <a href="#sonhos" class="p-[28px] md:p-[32px] bg-[var(--color-muted)] min-h-[275px] md:min-h-[335px] flex flex-col rounded-[4px]">
+            <span class="text-[10px] tracking-[0.1em] font-semibold uppercase">01 / CAPACITAÇÃO PRÁTICA</span>
+            <h3 class="display-heading text-[37px] md:text-[38px] mt-5 md:mt-[30px] mb-[20px]">Costurando<br />Sonhos</h3>
+            <p class="text-[16px] mb-[25px]">Corte, costura, artesanato e gestão de pequenos negócios com inclusão digital.</p>
+            <span class="mt-auto text-[13px] font-bold">Conheça o percurso ↗</span>
+          </a>
+
+          <a href="#lab" class="p-[28px] md:p-[32px] bg-[var(--color-primary)] text-white min-h-[275px] md:min-h-[335px] flex flex-col rounded-[4px]">
+            <span class="text-[10px] tracking-[0.1em] font-semibold uppercase">02 / INCLUSÃO ECONÓMICA</span>
+            <h3 class="display-heading text-[37px] md:text-[38px] mt-5 md:mt-[30px] mb-[20px]">Wansati<br />LAB</h3>
+            <p class="text-[16px] mb-[25px]">Empregabilidade e empreendedorismo para 100 mulheres e jovens da Matola e de Marracuene.</p>
+            <span class="mt-auto text-[13px] font-bold">Do saber ao rendimento ↗</span>
+          </a>
+
+          <a href="#verdes" class="p-[28px] md:p-[32px] bg-[var(--color-accent)] text-white min-h-[275px] md:min-h-[335px] flex flex-col rounded-[4px]">
+            <span class="text-[10px] tracking-[0.1em] font-semibold uppercase">03 / ECONOMIA CIRCULAR</span>
+            <h3 class="display-heading text-[37px] md:text-[38px] mt-5 md:mt-[30px] mb-[20px]">Costurando<br />Sonhos Verdes</h3>
+            <p class="text-[16px] mb-[25px]">Resíduos ganham uma nova vida em peças de croché e capulana.</p>
+            <span class="mt-auto text-[13px] font-bold">Descubra os workshops ↗</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- DIVISOR PONTILHADO -->
+      <div class="h-[50px] px-[7%] text-[var(--color-primary)]" aria-hidden="true">
+        <svg viewBox="0 0 1200 65" class="w-full h-full">
+          <path d="M0 32 C180 32 170 4 300 32 S480 62 600 32 S780 4 900 32 S1080 62 1200 32" class="stitch-path" />
+        </svg>
+      </div>
+
+      <!-- WANSATI LAB -->
+      <section id="lab" class="bg-[var(--color-brand)] text-white mt-10 px-[6%] py-[55px] md:px-[7%] md:py-[90px] scroll-mt-5">
+        <div class="grid grid-cols-1 md:grid-cols-[1.2fr_1fr] gap-[25px] md:gap-[60px] items-end mb-[25px] md:mb-[35px]">
+          <div>
+            <p class="text-[11px] font-bold tracking-[0.15em] uppercase mb-[22px] text-[var(--color-gold)]">
+              WANSATI LAB · FEF-OSC / MOZINCLUSÃO
+            </p>
+            <h2 class="display-heading text-[39px] md:text-[clamp(36px,4.1vw,58px)] font-extrabold m-0">
+              Do saber<br />ao rendimento.
+            </h2>
+          </div>
+          <div>
+            <p>Empregabilidade, empreendedorismo e inclusão económica. A costura, o artesanato e a reciclagem são meios para criar oportunidades.</p>
+            <p class="text-[13px] mt-2">Apoio: Embaixada de França · FEF-OSC / Mozinclusão</p>
+          </div>
+        </div>
+
+        <div class="flex items-center flex-wrap gap-[25px] md:gap-[50px] border-y border-dashed border-[var(--color-muted-fg)] py-[25px] my-[38px]">
+          <div>
+            <strong class="text-[55px] font-display text-[var(--color-gold)] leading-none block">40</strong>
+            <span class="block text-[13px] mt-1">participantes no T3, Matola</span>
+          </div>
+          <div>
+            <strong class="text-[55px] font-display text-[var(--color-gold)] leading-none block">60</strong>
+            <span class="block text-[13px] mt-1">participantes em Marracuene</span>
+          </div>
+          <p class="text-[14px] w-full md:w-auto md:ml-auto m-0">
+            Calendário previsto<br />
+            <b>Novembro 2026 — Junho 2028</b><br />
+            20 meses · início após assinatura da convenção
+          </p>
+        </div>
+
+        <h3 class="display-heading text-[28px]">O Método Wansati®</h3>
+        <div id="method-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-[24px] lg:gap-[14px] my-[35px] mb-[45px]"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-[25px] md:gap-[60px] border-t border-dashed border-[var(--color-muted-fg)] pt-[24px] text-[15px]">
+          <div>
+            <h3 class="display-heading text-[28px] mb-3">Instrumentos para avançar</h3>
+            <ul class="list-disc pl-[18px] space-y-[7px]">
+              <li>Portfólio da Participante</li>
+              <li>Plano Individual de Inserção Económica (PIIE)</li>
+              <li>Business Passport Wansati</li>
+              <li>Madrinhas Digitais: cada madrinha acompanha 4 a 5 participantes</li>
+            </ul>
+          </div>
+          <div class="space-y-3">
+            <p class="text-[11px] font-bold tracking-[0.15em] uppercase text-[var(--color-gold)]">
+              METAS DO PROJECTO · NÃO SÃO RESULTADOS
+            </p>
+            <p>≥85% de conclusão · ≥80 iniciativas económicas activadas ou fortalecidas · ≥15 actores no Clube · catálogo digital · ≥1 feira.</p>
+            <p>Coordenação: Cooperativa Wansati Wachonga. Com ACS, AMPCM, Coopermondo, Fundação MUVA, Escola Secundária do Livramento e Loja Pandzula.</p>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row sm:items-center gap-[14px] md:gap-[24px] flex-wrap mt-[30px]">
+          <a href="#contactos" class="btn-primary">Quero participar ↗</a>
+          <a href="#contactos" class="text-link-underline">Sou empresa ou actor de mercado →</a>
+          <a href="#estagios" class="text-link-underline">Estágios →</a>
+        </div>
+      </section>
+
+      <!-- SOBRE -->
+      <section id="sobre" class="grid grid-cols-1 md:grid-cols-2 gap-[25px] md:gap-[40px] lg:gap-[90px] bg-[var(--color-muted)] px-[6%] py-[55px] md:px-[7%] md:py-[90px] scroll-mt-5">
+        <div class="space-y-4">
+          <p class="text-[11px] font-bold tracking-[0.15em] uppercase mb-[22px]">UMA HISTÓRIA TECIDA EM CONJUNTO</p>
+          <h2 class="display-heading text-[39px] md:text-[clamp(36px,4.1vw,58px)] font-extrabold m-0">Wansati waku shonga.</h2>
+          <p class="text-[25px] text-[var(--color-primary)] font-display font-semibold">“Mulher Bonita”, em Changana.</p>
+          <p>Uma cooperativa de mulheres sem fins lucrativos, enraizada no Bairro T3, que liga capacidades, produção e comercialização. As mulheres são protagonistas do seu trabalho, dos seus negócios e das suas escolhas.</p>
+          <p>O objecto social abrange capacitação em corte e costura, feiras e exposições, venda de artigos confeccionados, máquinas de costura e acessórios.</p>
+          <p>Membro da AMPCM e da FemTech. Participação nas metodologias Think.COOP e My.COOP, com Coopermondo e AMPCM.</p>
+        </div>
+
+        <div class="border-l-2 border-dashed border-[var(--color-primary)] pl-[30px] space-y-[22px]">
+          <article>
+            <b class="text-[var(--color-primary)] text-[22px] font-display block">2014–2016</b>
+            <p class="text-[15px] my-[6px]">A Loja Social nasce com apoio da Cáritas de Maputo e da Comissão Justiça e Paz.</p>
+          </article>
+          <article>
+            <b class="text-[var(--color-primary)] text-[22px] font-display block">2017</b>
+            <p class="text-[15px] my-[6px]">Fundação da Cooperativa e início do apoio da Embaixada de França, através do PISCCA.</p>
+          </article>
+          <article>
+            <b class="text-[var(--color-primary)] text-[22px] font-display block">2018</b>
+            <p class="text-[15px] my-[6px]">Registo formal em 30 de Outubro. Publicação no Boletim da República, III Série, n.º 243, de 13 de Dezembro.</p>
+          </article>
+          <article>
+            <b class="text-[var(--color-primary)] text-[22px] font-display block">2021–2022</b>
+            <p class="text-[15px] my-[6px]">Evento Matalane: The Silence of Sexual Harassment and Violence, em 3 de Abril de 2021, na Baixa de Maputo, com apoio da UNFPA. Limpeza comunitária, registo do nome comercial e produção de cortinas por encomenda em 2022.</p>
+          </article>
+          <article>
+            <b class="text-[var(--color-primary)] text-[22px] font-display block">2026</b>
+            <p class="text-[15px] my-[6px]">Wansati LAB aprovado pelo FEF-OSC e Costurando Sonhos Verdes apoiado pela Arete Arts Foundation.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- COSTURANDO SONHOS -->
+      <section id="sonhos" class="text-center px-[6%] py-[55px] md:px-[7%] md:py-[90px] scroll-mt-5">
+        <p class="text-[11px] font-bold tracking-[0.15em] uppercase mb-[22px]">COSTURANDO SONHOS</p>
+        <h2 class="display-heading text-[39px] md:text-[clamp(36px,4.1vw,58px)] font-extrabold m-0">
+          Aprender fazendo.<br />Crescer empreendendo.
+        </h2>
+        <p class="max-w-[780px] text-[20px] mx-auto mt-4">
+          Capacitação prática em corte, costura e artesanato, gestão de pequenos negócios com inclusão digital.
+        </p>
+        <div class="flex justify-center flex-wrap gap-[10px] md:gap-[15px] my-[35px] text-[14px] md:text-[15px] font-semibold">
+          Inscrição <span class="text-[var(--color-primary)]">→</span>
+          Treinamento prático <span class="text-[var(--color-primary)]">→</span>
+          Gestão de pequeno negócio <span class="text-[var(--color-primary)]">→</span>
+          Inclusão digital <span class="text-[var(--color-primary)]">→</span>
+          Produção e renda
+        </div>
+        <a href="#contactos" class="btn-primary">Manifestar interesse ↗</a>
+      </section>
+
+      <!-- COSTURANDO SONHOS VERDES -->
+      <section id="verdes" class="bg-[var(--color-accent)] text-white px-[6%] py-[55px] md:px-[7%] md:py-[90px] scroll-mt-5">
+        <p class="text-[11px] font-bold tracking-[0.15em] uppercase mb-[22px]">COSTURANDO SONHOS VERDES</p>
+        <h2 class="display-heading text-[39px] md:text-[clamp(36px,4.1vw,58px)] font-extrabold m-0">
+          Novas vidas para<br />o que parecia chegar ao fim.
+        </h2>
+        <p class="max-w-[780px] text-[20px] mt-4">
+          Garrafas PET, tampinhas, argolas de lata e sacos de arroz transformados em peças de croché e capulana. Workshops gratuitos de sustentabilidade e economia circular.
+        </p>
+
+        <figure class="my-8 mx-auto max-w-[720px]">
+          <img
+            width="1080"
+            height="1350"
+            src="/src/assets/img/imagem-verde.webp"
+            alt="Cartaz Costurando Sonhos Verdes: workshop gratuito de criação artesanal e economia circular na Mafalala, 13 e 14 de Outubro, das 8h30 às 12h30."
+            loading="lazy"
+            class="block w-full h-auto object-contain rounded-[12px]"
+          />
+          <figcaption class="mt-3 text-[17px] text-center">Workshop na Mafalala · Costurando Sonhos Verdes</figcaption>
+        </figure>
+
+        <div aria-labelledby="workshop-fotos" class="my-[42px]">
+          <h3 id="workshop-fotos" class="display-heading text-[26px] md:text-[clamp(26px,3vw,38px)] mb-4">
+            Momentos do workshop na Mafalala
+          </h3>
+          <p>Costurando Sonhos Verdes: aprendizagem prática, reaproveitamento de materiais e trabalho em comunidade.</p>
+          <div id="workshop-photos" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-[10px] sm:gap-5 mt-6 items-start"></div>
+        </div>
+
+        <div id="agenda" class="grid grid-cols-1 md:grid-cols-3 gap-[25px] my-[40px]">
+          <article class="border border-dashed border-current p-[25px]">
+            <span class="text-[11px] tracking-[0.1em] uppercase">01 / MAFALALA</span>
+            <h3 class="display-heading text-[30px] md:text-[34px] my-[20px]">13 e 14<br />de Outubro</h3>
+            <p class="text-[14px]">8h30–12h30 · duas manhãs</p>
+          </article>
+          <article class="border border-dashed border-current p-[25px]">
+            <span class="text-[11px] tracking-[0.1em] uppercase">02 / MARRACUENE</span>
+            <h3 class="display-heading text-[30px] md:text-[34px] my-[20px]">11 e 12<br />de Novembro</h3>
+            <p class="text-[14px]">8h30–12h30 · duas manhãs</p>
+          </article>
+          <article class="border border-dashed border-current p-[25px]">
+            <span class="text-[11px] tracking-[0.1em] uppercase">03 / T3</span>
+            <h3 class="display-heading text-[30px] md:text-[34px] my-[20px]">24 e 25<br />de Novembro</h3>
+            <p class="text-[14px]">8h30–12h30 · duas manhãs</p>
+          </article>
+        </div>
+
+        <p class="mb-3">Meta: 20 participantes. As peças seguem para a exposição da Arete Arts Foundation em Junho de 2027. Contacte-nos para conhecer o calendário e as inscrições disponíveis.</p>
+        <p class="text-[13px] mb-6">Com o apoio de Arete Arts Foundation · Em parceria com Museu da Mafalala e Associação Consciente Sociedade · Organização: Wansati Wachonga</p>
+        <a href="#contactos" class="btn-primary">Saber mais sobre os workshops ↗</a>
+      </section>
+
+      <!-- LOJA SOCIAL PANDZULA -->
+      <section id="pandzula" class="px-[6%] py-[55px] md:px-[7%] md:py-[90px] scroll-mt-5">
+        <div class="grid grid-cols-1 md:grid-cols-[1.2fr_1fr] gap-[25px] md:gap-[60px] items-end mb-[25px] md:mb-[35px]">
+          <div>
+            <p class="text-[11px] font-bold tracking-[0.15em] uppercase mb-[22px]">LOJA SOCIAL PANDZULA</p>
+            <h2 class="display-heading text-[39px] md:text-[clamp(36px,4.1vw,58px)] font-extrabold m-0">
+              Feito com propósito.<br />Escolhido por si.
+            </h2>
+          </div>
+          <p class="max-w-[440px] text-[var(--color-muted-fg)] m-0">
+            Artigos de economia criativa e sustentável. Para conhecer as peças disponíveis ou fazer uma encomenda, fale com a nossa equipa.
+          </p>
+        </div>
+
+        <div id="product-list" class="grid grid-cols-1 md:grid-cols-2 md:gap-x-[40px]"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-[40px] mt-[40px]">
+          <div>
+            <h3 class="display-heading text-[22px] mb-1">Para empresas e eventos</h3>
+            <p class="text-[15px] text-[var(--color-muted-fg)]">Converse connosco sobre uniformes, brindes e artigos personalizados.</p>
+          </div>
+          <div>
+            <h3 class="display-heading text-[22px] mb-1">Uma escolha circular</h3>
+            <p class="text-[15px] text-[var(--color-muted-fg)]">Criatividade, reaproveitamento e valorização do trabalho local.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- NOTÍCIAS -->
+      <section id="noticias" class="px-[6%] py-[55px] md:px-[7%] md:py-[90px] scroll-mt-5 space-y-6">
+        <div class="grid grid-cols-1 md:grid-cols-[1.2fr_1fr] gap-[25px] md:gap-[60px] items-end mb-[25px] md:mb-[35px]">
+          <div>
+            <p class="text-[11px] font-bold tracking-[0.15em] uppercase mb-[22px]">NOTÍCIAS E ACTUALIZAÇÕES</p>
+            <h2 class="display-heading text-[39px] md:text-[clamp(36px,4.1vw,58px)] font-extrabold m-0">
+              O que estamos<br />a construir juntas.
+            </h2>
+          </div>
+          <p class="max-w-[440px] text-[var(--color-muted-fg)] m-0">
+            Conheça os momentos e as iniciativas que traduzem o compromisso da Wansati Wachonga com a inclusão económica e o desenvolvimento comunitário.
+          </p>
+        </div>
+
+        <a href="/src/pages/noticia-workshop-macaneta.html" class="grid grid-cols-1 md:grid-cols-[1fr_1.2fr] gap-6 items-center bg-[var(--color-card)] border border-[var(--color-border)] rounded-xl overflow-hidden p-4 md:p-6 hover:border-[var(--color-primary)] transition-colors">
+          <img
+            width="1000"
+            height="667"
+            src="https://assets.kleap.io/116136/images/1794852559952-WANSATI-50.webp"
+            alt="Participantes e monitora a coser no workshop de economia circular no CASIM, Macaneta"
+            loading="lazy"
+            class="w-full h-56 md:h-64 object-cover rounded-lg"
+          />
+          <div class="space-y-2">
+            <p class="text-[11px] font-bold tracking-[0.15em] uppercase text-[var(--color-primary)]">
+              COSTURANDO SONHOS VERDES · MACANETA
+            </p>
+            <h3 class="display-heading text-[28px]">Workshop de Economia Circular &amp; Artesanato</h3>
+            <p class="text-[var(--color-muted-fg)]">Resíduos que se transformam em oportunidades: 16 mulheres, 2 dias de capacitação prática no CASIM, Macaneta.</p>
+            <span class="text-link-underline pt-2">Ler a notícia e ver as fotografias ↗</span>
+          </div>
+        </a>
+
+        <a href="/src/pages/noticia-mozinclusao.html" class="grid grid-cols-1 md:grid-cols-[1fr_1.2fr] gap-6 items-center bg-[var(--color-card)] border border-[var(--color-border)] rounded-xl overflow-hidden p-4 md:p-6 hover:border-[var(--color-primary)] transition-colors">
+          <img
+            width="2160"
+            height="1440"
+            src="/src/assets/img/momentoAssinatura.webp"
+            alt="Assinatura da convenção de financiamento do programa MozInclusão"
+            loading="lazy"
+            class="w-full h-56 md:h-64 object-cover rounded-lg"
+          />
+          <div class="space-y-2">
+            <p class="text-[11px] font-bold tracking-[0.15em] uppercase text-[var(--color-primary)]">
+              WANSATI LAB · MOZINCLUSÃO
+            </p>
+            <h3 class="display-heading text-[28px]">Lançamento do MozInclusão: Wansati Lab Promove Inserção Económica na Matola e Marracuene</h3>
+            <p class="text-[var(--color-muted-fg)]">Projeto cofundado e gerido para impulsionar mulheres e jovens através do cooperativismo, economia criativa e inovação social.</p>
+            <span class="text-link-underline pt-2">Ler a notícia completa ↗</span>
+          </div>
+        </a>
+      </section>
+
+      <!-- PARCEIROS -->
+      <section class="bg-[var(--color-muted)] px-[6%] py-[55px] md:px-[7%] md:py-[90px]">
+        <p class="text-[11px] font-bold tracking-[0.15em] uppercase mb-[22px]">IMPACTO E PARCEIROS</p>
+        <h2 class="display-heading text-[39px] md:text-[clamp(36px,4.1vw,58px)] font-extrabold m-0">Ninguém cresce sozinha.</h2>
+        <p class="mt-3 text-[var(--color-muted-fg)]">Uma rede de parcerias e apoios que acompanha o percurso da Cooperativa e dos seus projectos.</p>
+        <div id="partner-list" class="grid grid-cols-2 sm:grid-cols-[repeat(auto-fit,minmax(175px,1fr))] gap-[10px] sm:gap-4 mt-[30px]"></div>
+      </section>
+
+      <!-- ESTÁGIOS -->
+      <section id="estagios" class="grid grid-cols-1 md:grid-cols-2 gap-[25px] md:gap-[70px] px-[6%] py-[55px] md:px-[7%] md:py-[90px] scroll-mt-5">
+        <div>
+          <p class="text-[11px] font-bold tracking-[0.15em] uppercase mb-[22px]">TRABALHE CONNOSCO</p>
+          <h2 class="display-heading text-[39px] md:text-[clamp(36px,4.1vw,58px)] font-extrabold m-0">
+            O seu talento pode<br />fazer parte desta rede.
+          </h2>
+        </div>
+        <div class="space-y-4">
+          <h3 class="display-heading text-[28px]">Estágio em Monitoria, Avaliação e Documentação</h3>
+          <p class="text-[15px]">Apoio aos instrumentos, preenchimento, análise, acompanhamento e documentação. Duração prevista: 20 meses, durante o projecto Wansati LAB.</p>
+          <p class="text-[15px]">Áreas de apoio: Administração e Contabilidade; M&amp;A, Género e Protecção; Comunicação; Mercado e Empreendedorismo; Competências Digitais e Mentoria.</p>
+          <p class="text-[15px]">O calendário comunicado indica candidaturas até 15 de Outubro. Contacte a Cooperativa para verificar a abertura da vaga.</p>
+          <a href="mailto:wansati.wachonga.cooperativa@gmail.com?subject=Interesse%20em%20est%C3%A1gio%20Wansati%20LAB" class="text-link-underline">
+            Enviar candidatura por e-mail ↗
+          </a>
+        </div>
+      </section>
+
+      <!-- CONTACTOS + FORMULÁRIO -->
+      <section id="contactos" class="grid grid-cols-1 md:grid-cols-2 gap-[25px] md:gap-[30px] lg:gap-[65px] bg-[var(--color-muted)] px-[6%] py-[55px] md:px-[7%] md:py-[90px] scroll-mt-5">
+        <div>
+          <p class="text-[11px] font-bold tracking-[0.15em] uppercase mb-[22px]">CADA CONTACTO ABRE UMA POSSIBILIDADE</p>
+          <h2 class="display-heading text-[39px] md:text-[clamp(36px,4.1vw,58px)] font-extrabold m-0">
+            Faça parte<br />desta rede.
+          </h2>
+          <p class="mt-3">Para participar, encomendar ou construir uma parceria, fale connosco.</p>
+
+          <address class="not-italic my-[30px]">
+            Avenida 4 de Outubro 2479<br />
+            Bairro T3, Infulene, Matola
+          </address>
+
+          <div class="grid gap-[7px] text-[13px] md:text-[15px] [overflow-wrap:anywhere]">
+            <a href="tel:+258842819269" class="hover:underline">+258 84 281 9269</a>
+            <a href="tel:+258841438990" class="hover:underline">+258 84 143 8990</a>
+            <a href="tel:+258829403240" class="hover:underline">+258 82 940 3240</a>
+            <a href="mailto:wansati.wachonga.cooperativa@gmail.com" class="hover:underline">wansati.wachonga.cooperativa@gmail.com</a>
+            <a href="mailto:lojasocial.moz@gmail.com" class="hover:underline">lojasocial.moz@gmail.com</a>
+          </div>
+
+          <p class="mt-5 text-[13px]">
+            <a href="https://www.facebook.com/CosturandoSonhosMoz" target="_blank" rel="noreferrer" class="hover:underline">CosturandoSonhosMoz ↗</a>
+            ·
+            <a href="https://www.facebook.com/CoopWW" target="_blank" rel="noreferrer" class="hover:underline">CoopWW ↗</a>
+          </p>
+
+          <a href="https://www.google.com/maps/search/?api=1&query=Avenida%204%20de%20Outubro%202479%20Infulene%20Matola" target="_blank" rel="noreferrer" class="text-link-underline mt-4">
+            Ver localização no mapa ↗
+          </a>
+        </div>
+
+        <div class="bg-[var(--color-card)] p-5 md:p-[30px] rounded-[10px] border border-[var(--color-border)] self-start">
+          <h3 class="display-heading text-[30px] mb-5">Vamos conversar</h3>
+
+          <form id="contact-form" class="space-y-4" novalidate>
+            <!-- Access Key do Web3Forms -->
+            <input type="hidden" name="access_key" value="521c7646-a627-433f-9ccb-954a72a114d4" />
+            <input type="hidden" name="from_name" value="Site Cooperativa Wansati Wachonga" />
+            <input type="checkbox" name="botcheck" class="hidden" style="display:none" />
+
+            <div>
+              <label for="name" class="block text-[14px] font-semibold mb-1">Nome *</label>
+              <input id="name" name="name" type="text" required class="w-full rounded-lg border border-[var(--color-border)] bg-[var(--color-bg)] px-3.5 py-2.5 text-[15px] focus:outline-none focus:border-[var(--color-primary)]" />
+            </div>
+
+            <div>
+              <label for="email" class="block text-[14px] font-semibold mb-1">E-mail *</label>
+              <input id="email" name="email" type="email" required class="w-full rounded-lg border border-[var(--color-border)] bg-[var(--color-bg)] px-3.5 py-2.5 text-[15px] focus:outline-none focus:border-[var(--color-primary)]" />
+            </div>
+
+            <div>
+              <label for="subject" class="block text-[14px] font-semibold mb-1">Assunto *</label>
+              <select id="subject" name="subject" required class="w-full rounded-lg border border-[var(--color-border)] bg-[var(--color-bg)] px-3.5 py-2.5 text-[15px] focus:outline-none focus:border-[var(--color-primary)]">
+                <option value="" disabled selected>Selecione uma opção</option>
+                <option value="Participar nos programas">Participar nos programas</option>
+                <option value="Encomendar na Loja Pandzula">Encomendar na Loja Pandzula</option>
+                <option value="Parceria / Clube de Empresas">Parceria / Clube de Empresas</option>
+                <option value="Estágios">Estágios</option>
+                <option value="Outro assunto">Outro assunto</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="message" class="block text-[14px] font-semibold mb-1">Mensagem *</label>
+              <textarea id="message" name="message" rows="4" required class="w-full rounded-lg border border-[var(--color-border)] bg-[var(--color-bg)] px-3.5 py-2.5 text-[15px] focus:outline-none focus:border-[var(--color-primary)]"></textarea>
+            </div>
+
+            <button type="submit" id="submit-btn" class="btn-primary w-full cursor-pointer">Enviar mensagem</button>
+            <p id="form-feedback" class="hidden text-[14px] font-semibold rounded-lg p-3" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="pt-[55px] pb-[25px] px-[7%] bg-[var(--color-brand)] text-white">
+      <div class="flex items-center gap-3 font-display font-extrabold text-[14px] tracking-[0.025em] leading-[1.2]">
+        <span class="text-[38px] sm:text-[54px] leading-none tracking-[-0.1em]">w<span class="text-[var(--color-gold)]">·</span></span>
+        <span>
+          WANSATI WACHONGA
+          <small class="block font-sans text-[7px] sm:text-[9px] font-normal tracking-[0.16em] mt-[7px]">
+            CADA PONTO CONTA.
+          </small>
+        </span>
+      </div>
+
+      <p class="text-[14px] my-[24px] mb-[35px]">
+        Cooperativa de mulheres sem fins lucrativos.<br />
+        Economia criativa, sustentável e colectiva.
+      </p>
+
+      <div class="border-t border-dashed border-[var(--color-muted-fg)] pt-[23px] flex flex-col sm:flex-row gap-3 sm:gap-[25px] justify-between text-[11px]">
+        <span>© <span id="current-year">2026</span> Wansati Wachonga</span>
+        <span>Lei n.º 23/2009 · NUEL 101075540 · NUIT 401120491</span>
+        <a href="#inicio" class="hover:underline">Voltar ao início ↑</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const methodSteps = [
+      ["Descobrir", "Mobilização, diagnóstico, linha de base e Plano Individual de Inserção Económica."],
+      ["Desenvolver", "Oficina Prática Wansati em 6 ciclos: empregabilidade, empreendedorismo, finanças, competências digitais e IA."],
+      ["Produzir", "Prática, eco-design, reciclagem têxtil, economia circular e criação de produtos ou serviços."],
+      ["Conectar", "Clube de Empresas e Actores de Mercado, catálogo digital e Feira “Feito na Comunidade”."],
+      ["Crescer", "Mentoria, consolidação, avaliação final e sistematização."]
+    ];
+
+    const workshopPhotos = [
+      { src: "/src/assets/img/mulheres-reciclagem.webp", width: 1280, height: 719, alt: "Participantes do workshop na Mafalala com materiais recolhidos para reaproveitamento." },
+      { src: "/src/assets/img/participantes-recolhemLixo.webp", width: 720, height: 1280, alt: "Participantes recolhem e separam materiais para as actividades de economia circular." },
+      { src: "/src/assets/img/trabalho-coletivo.webp", width: 1280, height: 719, alt: "Trabalho colectivo na separação de materiais durante o workshop na Mafalala." },
+      { src: "/src/assets/img/participantesOfincina.webp", width: 1280, height: 719, alt: "Participantes percorrem a Mafalala durante a actividade comunitária do projecto." },
+      { src: "/src/assets/img/participantesAprendendo.webp", width: 1280, height: 719, alt: "Oficina de costura e criação artesanal com acompanhamento prático." },
+      { src: "/src/assets/img/participantesTecidos.webp", width: 720, height: 1280, alt: "Participantes trabalham com tecidos na oficina Costurando Sonhos Verdes." }
+    ];
+
+    const products = [
+      ["Carteiras", "Peças em capulana para acompanhar o dia-a-dia."],
+      ["Brincos", "Acessórios que valorizam a expressão artesanal."],
+      ["Necessaires", "Organização prática com identidade têxtil."],
+      ["Chinelos em capulana", "Cor e criatividade em peças de uso quotidiano."],
+      ["Casacos em capulana", "Vestuário que dá protagonismo aos tecidos."],
+      ["Cortinas por encomenda", "Produção têxtil para casas e outros espaços."]
+    ];
+
+    const extraPartners = [
+      "Cáritas de Maputo",
+      "Justiça e Paz",
+      "Igreja do Livramento-T3",
+      "AMPCM",
+      "FemTech",
+      "Coopermondo",
+      "Associação Consciente Sociedade",
+      "Museu da Mafalala",
+      "AICS",
+      "UNFPA · evento Matalane, 2021",
+      "Câmara de Comércio França-Moçambique"
+    ];
+
+    const partners = [
+      { name: "Embaixada de França · PISCCA (anos anteriores)", logo: "/src/assets/img/logo-embaixada-franca.webp" },
+      { name: "Embaixada de França · Fundo FEF-OSC (este ano)", logo: "/src/assets/img/logo-embaixada-franca.webp" },
+      { name: "Arete Arts Foundation", logo: "/src/assets/img/logoarte.png" },
+      { name: "Cooperativa de Educação Ambiental Repensar", logo: "/src/assets/img/logoPensar.webp" },
+      { name: "Fundação MUVA · apoio técnico ao WANSATI LAB no âmbito do MozInclusão — FEF-OSC", logo: "/src/assets/img/logoWuva.webp" },
+      ...extraPartners.map((name) => ({ name }))
+    ];
+
+    const methodGrid = document.getElementById("method-grid");
+    if (methodGrid) {
+      methodGrid.innerHTML = methodSteps
+        .map(
+          ([name, text], index) => `
+            <article>
+              <span class="w-[38px] h-[38px] bg-[var(--color-gold)] text-[var(--color-fg)] grid place-items-center rounded-full font-bold">${index + 1}</span>
+              <h4 class="display-heading text-[22px] sm:text-[18px] lg:text-[22px] mt-5 mb-[13px]">${name}</h4>
+              <p class="text-[14px] md:text-[13px] leading-[1.6]">${text}</p>
+            </article>
+          `
+        )
+        .join("");
+    }
+
+    const workshopPhotosEl = document.getElementById("workshop-photos");
+    if (workshopPhotosEl) {
+      workshopPhotosEl.innerHTML = workshopPhotos
+        .map(
+          (photo) => `
+            <figure class="m-0">
+              <img
+                src="${photo.src}"
+                width="${photo.width}"
+                height="${photo.height}"
+                alt="${photo.alt}"
+                loading="lazy"
+                decoding="async"
+                class="block w-full h-auto rounded-[12px]"
+              />
+            </figure>
+          `
+        )
+        .join("");
+    }
+
+    const productListEl = document.getElementById("product-list");
+    if (productListEl) {
+      productListEl.innerHTML = products
+        .map(
+          ([name, text], index) => `
+            <article class="flex gap-5 items-center border-b border-[var(--color-border)] py-[27px]">
+              <span class="text-[13px] text-[var(--color-primary)] font-semibold">0${index + 1}</span>
+              <div>
+                <h3 class="display-heading text-[25px] m-0 mb-2">${name}</h3>
+                <p class="text-[14px] m-0 text-[var(--color-muted-fg)]">${text}</p>
+              </div>
+              <a href="#contactos" aria-label="Encomendar ${name}" class="ml-auto text-[28px] leading-none">↗</a>
+            </article>
+          `
+        )
+        .join("");
+    }
+
+    const partnerListEl = document.getElementById("partner-list");
+    if (partnerListEl) {
+      partnerListEl.innerHTML = partners
+        .map(
+          (partner) => `
+            <article class="min-h-[96px] sm:min-h-[100px] p-3 sm:p-[18px] bg-[var(--color-bg)] border border-[var(--color-border)] rounded-[12px] flex flex-col items-center justify-center gap-3 text-center font-semibold text-[12px] sm:text-[14px]">
+              ${
+                partner.logo
+                  ? `<img src="${partner.logo}" alt="Logótipo de ${partner.name}" width="220" height="90" loading="lazy" class="block w-auto max-w-full h-[56px] sm:h-[68px] object-contain" />`
+                  : ""
+              }
+              <span class="leading-[1.25]">${partner.name}</span>
+            </article>
+          `
+        )
+        .join("");
+    }
+
+    const yearEl = document.getElementById("current-year");
+    if (yearEl) {
+      yearEl.textContent = String(new Date().getFullYear());
+    }
+
+    const mobileMenu = document.getElementById("mobile-menu");
+    if (mobileMenu) {
+      mobileMenu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.open = false;
+        });
+      });
+    }
+  </script>
+
+  <script src="/src/js/form-web3forms.js" defer></script>
+</body>
+</html>
