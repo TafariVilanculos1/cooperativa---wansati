@@ -13,6 +13,10 @@
       {
         "source": "/noticia-workshop-macaneta",
         "destination": "/src/pages/noticia-workshop-macaneta.html"
+      },
+      {
+        "source": "/eventos",
+        "destination": "/src/pages/eventos.html"
       }
     ],
     "headers": [
